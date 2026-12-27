@@ -208,15 +208,17 @@
 		<div class="code" role="group" aria-label="Traits">
 			<p><span class="kw">traits</span>[] <span class="id">novatorem</span> = &lbrace;</p>
 			<p class="line">
-				<span class="typed" style:--chars={typedLength}
-					>{#each traits as trait, i (trait)}<button
+				<span class="typed" style:--chars={typedLength}>
+					{#each traits as trait, i (trait)}<button
 							type="button"
 							class="trait"
 							class:active={active === trait}
 							aria-pressed={active === trait}
-							onclick={() => choose(trait)}>{trait}</button
-						>{#if i < traits.length - 1}<span>,&nbsp;</span>{/if}{/each}</span
-				>
+							onclick={() => choose(trait)}
+						>
+							{trait}
+						</button>{#if i < traits.length - 1}<span>,&nbsp;</span>{/if}{/each}
+				</span>
 			</p>
 			<p>&rbrace;</p>
 		</div>

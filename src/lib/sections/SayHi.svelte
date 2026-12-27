@@ -48,19 +48,19 @@
 	</div>
 
 	<p class="credits">
-		<span
-			>Built with <a href="https://svelte.dev/docs/kit">SvelteKit</a> and
-			<a href="https://tailwindcss.com/">Tailwind CSS</a></span
-		>
+		<span>
+			Built with <a href="https://svelte.dev/docs/kit">SvelteKit</a> and
+			<a href="https://tailwindcss.com/">Tailwind CSS</a>
+		</span>
 		<span>Set in <a href="https://fonts.google.com/specimen/Archivo">Archivo</a></span>
-		<span
-			>Icons from <a href="https://lucide.dev/">Lucide</a> and
-			<a href="https://simpleicons.org/">Simple Icons</a></span
-		>
-		<span
-			>Previews from the
-			<a href="https://performance-partners.apple.com/search-api">iTunes Search API</a></span
-		>
+		<span>
+			Icons from <a href="https://lucide.dev/">Lucide</a> and
+			<a href="https://simpleicons.org/">Simple Icons</a>
+		</span>
+		<span>
+			Previews from the
+			<a href="https://performance-partners.apple.com/search-api">iTunes Search API</a>
+		</span>
 		<a href={site.source}>Source on GitHub</a>
 	</p>
 </footer>

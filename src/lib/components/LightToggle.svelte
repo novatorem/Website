@@ -24,11 +24,12 @@
 	aria-label="Starlight"
 	aria-pressed={light ? light === 'night' : undefined}
 >
-	<span class="state day"><Icon name="sun" /><span class="max-[30rem]:sr-only">Daylight</span></span
-	>
-	<span class="state night"
-		><Icon name="moon" /><span class="max-[30rem]:sr-only">Starlight</span></span
-	>
+	<span class="state day">
+		<Icon name="sun" /><span class="max-[30rem]:sr-only">Daylight</span>
+	</span>
+	<span class="state night">
+		<Icon name="moon" /><span class="max-[30rem]:sr-only">Starlight</span>
+	</span>
 </button>
 
 <style>
