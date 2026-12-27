@@ -28,8 +28,9 @@
 					<span class="title">{book.title}</span>
 					{#if book.authors.length}<span class="by">{byline(book.authors)}</span>{/if}
 				</span>
-				{#if date}<span class="when tabular">{show === 'reading' ? `since ${date}` : date}</span
-					>{/if}
+				{#if date}<span class="when tabular">
+						{show === 'reading' ? `since ${date}` : date}
+					</span>{/if}
 			</a>
 		</li>
 	{/each}

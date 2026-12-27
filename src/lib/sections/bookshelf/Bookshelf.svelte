@@ -61,9 +61,9 @@
 	{/if}
 
 	<p class="credit">
-		Tracked on <a href={shelf?.profileUrl ?? site.hardcover}
-			>Hardcover <Icon name="arrow-up-right" size={14} /></a
-		>
+		Tracked on <a href={shelf?.profileUrl ?? site.hardcover}>
+			Hardcover <Icon name="arrow-up-right" size={14} />
+		</a>
 	</p>
 </section>
 

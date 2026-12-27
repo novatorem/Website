@@ -57,9 +57,9 @@
 			disabled={player.index === -1}
 			style:--fill="{(player.time / player.length) * 100}%"
 		/>
-		<span class="tabular"
-			><span class:playing={player.playing}>{player.status}</span> · {clock(player.time)}</span
-		>
+		<span class="tabular">
+			<span class:playing={player.playing}>{player.status}</span> · {clock(player.time)}
+		</span>
 	</div>
 
 	<div class="volume">
@@ -90,8 +90,10 @@
 		Full song on
 		<a href={shown?.spotifyUrl}>Spotify</a>{#if shown?.appleMusicUrl}<span
 				class="sep"
-				aria-hidden="true">·</span
-			><a href={shown.appleMusicUrl}>Apple Music</a>{/if}
+				aria-hidden="true"
+			>
+				·
+			</span><a href={shown.appleMusicUrl}>Apple Music</a>{/if}
 	</p>
 </div>
 
